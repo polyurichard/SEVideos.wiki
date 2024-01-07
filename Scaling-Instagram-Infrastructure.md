@@ -111,12 +111,15 @@ The final section discusses Instagram's unique workforce and its approach to han
 
 **Timestamp:** [37:50](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=2270s)
 
-The engineers shed light on Instagram's continuous deployment process and how they ensure that new code doesn't break existing features. Here's a summary:
 
-- Continuous Deployment: Instagram continuously rolls out its master repository, resulting in 40 to 60 rollouts per day, with typical commits going live within an hour of landing in the master.
-- Code Review and Unit Testing: Code review and unit testing are crucial to their deployment process. They acknowledge the importance of unit testing and share their experience with significant performance improvements achieved by employing tests.
+In the digital age, where trends shift at breakneck speeds, the ability to deploy new features rapidly is invaluable. Instagram, a platform under constant pressure to innovate and scale, has mastered the art of deployment and rollout, ensuring a seamless user experience despite frequent updates. Let's delve into the mechanisms that keep Instagram at the forefront of social media innovation.
+
+- Continuous Deployment: Instagram continuously rolls out its master repository, resulting in 40 to 60 rollouts per day, with typical commits going live within an hour of landing in the master.  Such a rapid cycle allows Instagram to promptly respond to emerging trends and user feedback.
+- Code Review and Unit Testing: : How does Instagram maintain stability with such frequent updates? The answer lies in their rigorous testing and review process. Each code commit undergoes a thorough review and a series of unit tests to catch potential issues early. Furthermore, as detailed at [39:10](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=2350s), before wider deployment, the code goes through a "canary" phase where it runs on a few production servers to monitor for unexpected behaviors or increases in error rates. This multi-layered approach helps prevent problematic changes from affecting the broader user base.
 - Production Canary: Instagram runs new code on a few production servers as a canary test before rolling it out to the entire production tier. They compare exception rates and errors to ensure code stability.
-- Monitoring and Alerting: Extensive monitoring and alerting systems help Instagram discover problems quickly. They mention that despite these precautions, they may still need to revert changes in production.
+- Monitoring and Alerting: Extensive monitoring and alerting systems help Instagram discover problems quickly.  Despite taking all precautions, issues can still slip through. Instagram has implemented a robust monitoring and alerting system to swiftly detect problems in the production environment. If an issue arises, they have the capability to revert changes promptly, minimizing any impact on users. This safety net allows them to maintain a high deployment frequency without compromising the quality of their service.
+- Developer Empowerment: Central to Instagram's deployment strategy is empowering their developers. By adopting a "work on master" approach, they eliminate the overhead and confusion of managing multiple branches. Developers can collaborate more efficiently, and performance monitoring is streamlined across all features. Feature exposure is controlled through gates, ensuring that only fully prepared features reach the end-users.
+- Load Testing: Before a feature is released to the masses, it undergoes rigorous load testing in a production-like environment. This helps the team anticipate and mitigate potential bottlenecks, ensuring that the infrastructure can handle new features at scale. As highlighted at [37:23](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=2243s), they simulate user requests to test backend capacity, preparing for smooth launches.
 
 ## 🔍 Conclusion
 
