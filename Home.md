@@ -1,1 +1,1 @@
-Welcome to the SEVideos wiki!
+[[_TOC_]]
