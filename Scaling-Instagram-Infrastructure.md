@@ -119,11 +119,15 @@ The final section discusses Instagram's unique workforce and its approach to han
 - Instagram's Infrastructure Solution: They mention Facebook's infrastructure solution, "Tao," which simplifies data modeling and API, enabling engineers to ship new features faster without breaking existing functionality.
 
 ##  🚀 Source Control and Feature Launch
-- Instagram adopts a "We Ship on Master" approach as their branching strategy. 
+
+**Timestamp:** [34:42](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=2062s)
+
+Instagram adopts a "We Ship on Master" approach as their branching strategy. 
   - This means that rather than managing multiple branches for different features or development stages, every change (diff) is committed directly to the master branch. 
   - The master branch is always kept in a deployable state, which facilitates continuous integration and rapid deployment. 
    - This approach eliminates the complexity and overhead associated with managing multiple branches and allows for a more streamlined and collaborative development process.
-- Instagram implemented a gated feature launch process, starting with internal testing and gradually rolling out to wider audiences. They also conducted extensive load testing in production environments to anticipate and mitigate potential issues. 
+
+Instagram also implemented a gated feature launch process, starting with internal testing and gradually rolling out to wider audiences. They also conducted extensive load testing in production environments to anticipate and mitigate potential issues. 
 
 ![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/4156d615-1ba3-4de0-8390-7662c54dd392)
 
