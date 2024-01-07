@@ -120,7 +120,7 @@ The final section discusses Instagram's unique workforce and its approach to han
 
 ##  🚀 Source Control and Feature Launch
 
-**Timestamp:** [34:42](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=2062s)
+**Timestamp:** [34:35](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=2075s)
 
 Instagram adopts a "We Ship on Master" approach as their branching strategy. 
   - This means that rather than managing multiple branches for different features or development stages, every change (diff) is committed directly to the master branch. 
