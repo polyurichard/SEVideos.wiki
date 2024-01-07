@@ -26,13 +26,24 @@ Scaling out is about expanding Instagram's infrastructure by adding more hardwar
 
 The lesson here is that even the most reliable infrastructures can face outages. Disaster readiness and regional failover capabilities are vital for service reliability.
 
+![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/5533ea10-48c1-450f-9fe9-dd8bb559dc8a)
+
 ## 🗃️ Mastering Data Management: How Instagram Scales its Databases
 **Timestamp:** [05:09](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=309s)
-In the realm of social media, where millions of interactions occur every second, robust and scalable databases are non-negotiable. Instagram, a platform that sees hundreds of millions of daily visits, has ingeniously navigated this complex landscape. Here's how they've scaled their databases:
+In the realm of social media, where millions of interactions occur every second, robust and scalable databases are non-negotiable. Instagram, a platform that sees hundreds of millions of daily visits, has ingeniously navigated this complex landscape. 
+
+![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/018b34ab-f84f-44f9-b5de-bef64ac84c10)
+
+
+Here's how they've scaled their databases:
 
 - **PostgreSQL for Core Data:** At [05:52](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=352s), we learn about Instagram's use of PostgreSQL to store critical user data like media and friendships. This choice reflects the platform's need for reliable transactions and data integrity. However, with the blessings of a master-replica setup, comes the challenge of managing increased latency during write operations across regions. Ingeniously, Instagram engineers tweak the system to minimize this delay, ensuring a smooth user experience.
 
+![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/a4e8839d-5592-4526-80a2-2541dae1aede)
+
 - **Cassandra for Flexibility and Scale:** At [06:58](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=418s), the speaker shifts to Cassandra, a NoSQL database known for its high availability and fault tolerance. Instagram leverages Cassandra's masterless architecture to store user feeds and activities, allowing them to scale horizontally with ease. The database's eventual consistency model is a strategic fit for Instagram's global, distributed environment.
+
+![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/0c412884-20d2-4fd3-a2ee-402403e0b567)
 
 - **Memcached for Performance:** At [08:54](https://www.youtube.com/watch?v=hnpzNAPiC0E&t=534s), the discussion pivots to Memcached, a high-performance, distributed memory caching system. Instagram utilizes Memcached to alleviate the load on their databases, significantly speeding up read operations. However, maintaining cache consistency across regions poses a unique set of challenges, which Instagram addresses through innovative solutions like demon processes for invalidating stale cache entries.
 
@@ -106,6 +117,19 @@ The final section discusses Instagram's unique workforce and its approach to han
 - Instagram's Diverse Workforce: Instagram has a diverse workforce, including engineers, interns, hacker mentors from Facebook, and good campers. The engineers vary in familiarity with the system, but they all contribute to shipping features rapidly.
 - Automating Caching: The engineers emphasize their desire for an architecture that automates caching and relieves the infrastructure team from babysitting the process, ensuring faster feature delivery.
 - Instagram's Infrastructure Solution: They mention Facebook's infrastructure solution, "Tao," which simplifies data modeling and API, enabling engineers to ship new features faster without breaking existing functionality.
+
+##  🚀 Source Control and Feature Launch
+- Instagram adopts a "We Ship on Master" approach as their branching strategy. 
+  - This means that rather than managing multiple branches for different features or development stages, every change (diff) is committed directly to the master branch. 
+  - The master branch is always kept in a deployable state, which facilitates continuous integration and rapid deployment. 
+   - This approach eliminates the complexity and overhead associated with managing multiple branches and allows for a more streamlined and collaborative development process.
+- Instagram implemented a gated feature launch process, starting with internal testing and gradually rolling out to wider audiences. They also conducted extensive load testing in production environments to anticipate and mitigate potential issues. 
+
+![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/4156d615-1ba3-4de0-8390-7662c54dd392)
+
+![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/6baf9d14-659d-487f-9a7d-6839b21bc66f)
+
+![image](https://github.com/PolyuCOMP2324Sem2/SEVideos/assets/218137/d4558df9-db0a-42ed-b6e4-0805718708fc)
 
 ## 🚀 Continuous Deployment and Rollout
 
